@@ -101,7 +101,7 @@ elif st.session_state.etape == 3:
         nom = html.escape(ville, quote=True)
         src = html.escape(image(ville), quote=True)
         cartes.append(f'<a class="ville" href="?destination={nom}" target="_self" aria-label="Choisir {nom}"><img src="{src}" alt="Vue de {nom}"><span>{nom}</span></a>')
-    cartes.append('<a class="libre" href="?destination=Libre" target="_self" aria-label="Choisir une destination libre"><strong>🌍 Destination au choix</strong><small>Je préfère choisir une autre ville !</small></a>')
+    cartes.append('<a class="libre" href="?destination=Libre" target="_self" aria-label="Choisir une destination libre"><strong>🌍 Destination au choix</strong><small>Une autre ville de ton choix !</small></a>')
     st.markdown('<div class="grille">' + ''.join(cartes) + '<div class="choisis">Choisis ✨</div></div>', unsafe_allow_html=True)
 
 elif st.session_state.etape == 4:
